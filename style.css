@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+.container{
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+nav{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.logo > h1{
+    font-size: 38px;
+    font-weight: 900;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+}
+
+li > a{
+    color: black;
+    font-size: 16px;
+}
+
+.qidiruv{
+    width: 480px;
+    height: 50px;
+    background: #f2f2f2;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 10px;
+}
+.qidiruv > input{
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 15px;
+}
+
+.icons{
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+}
+.section1{
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(246, 241, 241);
+
+  
+}
+
+.section1 .container-section{
+  width: 1250px;
+  height: auto;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  
+}
+
+.section1 .container-section .section1-ong{
+  width: 50%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.section1 .container-section .section1-ong h1 {   
+ font-size: 66px;
+ font-family: sans-serif;
+ font-weight: 900;
+ line-height: 60px;
+ margin: 20px 0;
+
+}
+
+.section1 .container-section .section1-ong p {
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px 0;
+
+
+}
+
+.section1 .container-section .section1-ong button{
+  width: 180px;
+  height: 46px;
+  color: white;
+  background-color: black;
+  border-radius: 26px;
+  font-size: 16px;
+  margin: 10px 0;
+}
+.section1 .container-section .section1-ong .box-sonlar{
+  width: 596px;
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+}
+.section1 .container-section .section1-ong .box-sonlar h1{
+width: 100px;
+height: 54px;
+font-weight: 700;
+font-size: 40px;
+}
+
+
+
+.section1 .container-section .section1-chap{
+  width: auto;
+  height: auto;
+
+
+}
+
+
+.section1 .container-section .section1-chap img {
+  width: 550px;
+  height: auto;
+
+}
+.black-section{
+  padding: 20px;
+  width: 100%;
+  height: 100px;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box{
+  display: flex;
+  justify-content: space-between;
+  gap: 150px;
+}
+.cards{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 49px;
+}
+.cars{
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.cards button{
+  width: 100px;
+  height: 32px;
+  border-radius: 50px;
+  border: none;
+}
+.style{
+  width: 1239px;
+  height: 800px;
+  margin: 40px auto ;
+  background-color: rgb(231, 225, 225);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.style h1{
+  margin-top:50px ;
+  width: 687px;
+  height: 58px;
+  font-size: 48px ;
+  font-weight: 900;
+}
+.style .imgs{
+  margin: 50px 50px;
+} 
+
+
+@media screen and (max-width: 1024px) {
+  
+
+    nav{
+        padding: 0 20px;
+        flex-wrap: wrap;
+        height: auto;
+        gap: 20px;
+    }
+
+    .qidiruv{
+        width: 300px;
+    }
+
+    .section1{
+        height: auto;
+        padding: 50px 0;
+    }
+
+    .section1 .container-section{
+        width: 95%;
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .section1 .container-section .section1-ong{
+        width: 100%;
+        align-items: center;
+    }
+
+    .section1 .container-section .section1-ong h1{
+        font-size: 50px;
+        line-height: 55px;
+    }
+
+    .section1 .container-section .section1-ong .box-sonlar{
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .section1 .container-section .section1-chap img{
+        width: 450px;
+    }
+
+    .black-section{
+        flex-wrap: wrap;
+        height: auto;
+        gap: 20px;
+    }
+
+    .box{
+        gap: 50px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cars{
+        flex-wrap: wrap;
+        height: auto;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .style{
+        width: 95%;
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .style h1{
+        width: 100%;
+        font-size: 38px;
+    }
+
+    .style .imgs img{
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+@media screen and (max-width: 768px)   {
+  
+
+    .logo h1{
+        font-size: 30px;
+    }
+
+    ul{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .qidiruv{
+        width: 100%;
+    }
+
+    .icons{
+        width: 100%;
+        justify-content: center;
+    }
+
+    .section1 .container-section .section1-ong h1{
+        font-size: 36px;
+        line-height: 42px;
+    }
+
+    .section1 .container-section .section1-ong p{
+        font-size: 14px;
+    }
+
+    .section1 .container-section .section1-chap img{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .section1 .container-section .section1-ong .box-sonlar{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        height: auto;
+    }
+
+    .black-section img{
+        width: 90px;
+    }
+
+    .style h1{
+        font-size: 28px;
+    }
+
+    .cards h1{
+        font-size: 28px;
+        text-align: center;
+    }
+}
